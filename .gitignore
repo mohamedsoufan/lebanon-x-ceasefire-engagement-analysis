@@ -1,0 +1,20 @@
+# Raw data — not for redistribution (X Terms of Service)
+raw/
+
+# Generated intermediates
+processed/
+
+# Generated outputs
+output/metrics.csv
+output/analysis_summary.txt
+output/top_claims.csv
+output/top_creators.csv
+output/top_accounts_for_review.csv
+output/cover_image.png
+output/figures/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env

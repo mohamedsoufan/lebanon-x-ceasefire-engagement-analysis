@@ -1,0 +1,58 @@
+# Known media accounts — one username per line (no @)
+# Lines starting with # are ignored. Case-insensitive.
+# Add accounts freely; they will be auto-labeled as "media" in step 2.
+
+# Pan-Arab satellite & wire
+AlJazeera
+AJArabic
+AJEnglish
+AlArabiya
+AlArabiya_Brk
+skynewsarabia
+Reuters
+AP
+AFP
+BBCArabic
+BBCWorld
+CNN
+CNNArabic
+
+# Lebanese broadcasters & newspapers
+LBCI_News
+OTVLebanon
+MTV_Lebanon
+NBNtv
+Teleliban
+AlJumhuriya
+annahar
+DailyStar_Leb
+L_Orient
+lorientlejour
+naharnet
+LebaneseForces
+LBCINewsAR
+
+# Lebanese wire & digital
+NNA_Lebanon
+NNALebanese
+LBCgroup
+mtv_arabic
+LBCINews
+elnashra
+modon_online
+
+# Regional outlets covering Lebanon
+HaaretzEnglish
+TimesOfIsrael
+IsraelHayom
+YnetNews
+i24NEWS_EN
+i24NEWS_AR
+
+# UN & official bodies
+UN_Lebanon
+UNIFIL_
+UNHCRLebanon
+WHOLebanon
+
+# Add more accounts below
